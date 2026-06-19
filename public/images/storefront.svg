@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Storefront photo placeholder">
+  <rect width="1200" height="630" fill="#11201C"/>
+  <g fill="none" stroke="#1E8A6E" stroke-width="3" opacity="0.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="430" y="250" width="340" height="120" rx="10"/>
+  </g>
+  <text x="600" y="320" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#BFE7DA">CYRUS MEDICAL CENTRE</text>
+  <text x="600" y="430" text-anchor="middle" font-family="ui-monospace, monospace" font-size="20" fill="#FCFDFB" opacity="0.6">replace with storefront.jpg (night signboard)</text>
+</svg>
